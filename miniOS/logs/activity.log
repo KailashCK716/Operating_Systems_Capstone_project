@@ -1,0 +1,192 @@
+2026-12-01 04:04:01,018 | INFO    | MiniOS started (batch=False)
+2026-12-01 04:04:01,018 | WARNING | Invalid menu choice: 'x'
+2026-12-01 04:04:01,018 | INFO    | Menu option 1 selected
+2026-12-01 04:04:01,018 | WARNING | Invalid menu input: 'abc'
+2026-12-01 04:04:01,019 | INFO    | Loaded 5 processes from processes_convoy.csv
+2026-12-01 04:04:01,019 | INFO    | FCFS: avg WT=20.60 avg TAT=27.80
+2026-12-01 04:04:01,019 | INFO    | SJF: avg WT=20.20 avg TAT=27.40
+2026-12-01 04:04:01,019 | INFO    | Priority: avg WT=20.40 avg TAT=27.60
+2026-12-01 04:04:01,019 | INFO    | RR(q=3): avg WT=7.40 avg TAT=14.60
+2026-12-01 04:04:01,020 | INFO    | Saved table scheduling_convoy.csv
+2026-12-01 04:04:01,181 | INFO    | Saved chart scheduling_convoy.png
+2026-12-01 04:04:01,258 | INFO    | Saved chart gantt_convoy_rr.png
+2026-12-01 04:04:01,258 | INFO    | Menu option 2 selected
+2026-12-01 04:04:01,259 | INFO    | Loaded reference string (12 refs) from pages_belady.txt
+2026-12-01 04:04:01,259 | INFO    | FIFO frames=3: 9 faults / 12 refs
+2026-12-01 04:04:01,259 | INFO    | LRU frames=3: 10 faults / 12 refs
+2026-12-01 04:04:01,259 | INFO    | Optimal frames=3: 7 faults / 12 refs
+2026-12-01 04:04:01,259 | INFO    | Saved table memory_belady_f3.csv
+2026-12-01 04:04:01,352 | INFO    | Saved chart memory_belady_f3.png
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=1: 12 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=1: 12 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=1: 12 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=2: 12 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=2: 12 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=2: 9 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=3: 9 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=3: 10 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=3: 7 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=4: 10 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=4: 8 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=4: 6 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=5: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=5: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=5: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=6: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=6: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=6: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | FIFO frames=7: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | LRU frames=7: 5 faults / 12 refs
+2026-12-01 04:04:01,352 | INFO    | Optimal frames=7: 5 faults / 12 refs
+2026-12-01 04:04:01,465 | INFO    | Saved chart memory_belady_sweep.png
+2026-12-01 04:04:01,465 | INFO    | Menu option 3 selected
+2026-12-01 04:04:01,466 | INFO    | Loaded Banker's data (5 processes, 3 resources) from banker_safe.json
+2026-12-01 04:04:01,466 | INFO    | Safety check: SAFE sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-12-01 04:04:01,466 | INFO    | Safety check: SAFE sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-12-01 04:04:01,466 | INFO    | P1 request [1, 0, 2]: Granted: system stays in a safe state
+2026-12-01 04:04:01,466 | INFO    | Menu option 3 selected
+2026-12-01 04:04:01,466 | INFO    | Loaded Banker's data (4 processes, 3 resources) from banker_unsafe.json
+2026-12-01 04:04:01,466 | INFO    | Safety check: UNSAFE sequence=[]
+2026-12-01 04:04:01,466 | INFO    | Menu option 1 selected
+2026-12-01 04:04:01,466 | ERROR   | Validation error: File number out of range
+2026-12-01 04:04:01,466 | INFO    | Menu option 4 selected
+2026-12-01 04:04:01,467 | INFO    | Loaded disk data (8 requests) from disk_classic.json
+2026-12-01 04:04:01,467 | INFO    | FCFS: total head movement = 640
+2026-12-01 04:04:01,467 | INFO    | SSTF: total head movement = 236
+2026-12-01 04:04:01,467 | INFO    | SCAN: total head movement = 331
+2026-12-01 04:04:01,467 | INFO    | C-SCAN: total head movement = 382
+2026-12-01 04:04:01,467 | INFO    | Saved table disk_classic.csv
+2026-12-01 04:04:01,579 | INFO    | Saved chart disk_classic.png
+2026-12-01 04:04:01,722 | INFO    | Saved chart disk_classic_paths.png
+2026-12-01 04:04:01,722 | INFO    | Menu option 7 selected
+2026-12-01 04:04:01,722 | INFO    | Session ended by user
+2026-12-01 04:04:02,187 | INFO    | MiniOS started (batch=True)
+2026-12-01 04:04:02,187 | INFO    | Loaded 5 processes from processes_convoy.csv
+2026-12-01 04:04:02,187 | INFO    | FCFS: avg WT=20.60 avg TAT=27.80
+2026-12-01 04:04:02,187 | INFO    | SJF: avg WT=20.20 avg TAT=27.40
+2026-12-01 04:04:02,187 | INFO    | Priority: avg WT=20.40 avg TAT=27.60
+2026-12-01 04:04:02,187 | INFO    | RR(q=3): avg WT=7.40 avg TAT=14.60
+2026-12-01 04:04:02,189 | INFO    | Saved table scheduling_convoy.csv
+2026-12-01 04:04:02,366 | INFO    | Saved chart scheduling_convoy.png
+2026-12-01 04:04:02,453 | INFO    | Saved chart gantt_convoy_rr.png
+2026-12-01 04:04:02,454 | INFO    | Loaded 8 processes from processes_random.csv
+2026-12-01 04:04:02,454 | INFO    | FCFS: avg WT=25.25 avg TAT=33.00
+2026-12-01 04:04:02,454 | INFO    | SJF: avg WT=19.50 avg TAT=27.25
+2026-12-01 04:04:02,454 | INFO    | Priority: avg WT=23.25 avg TAT=31.00
+2026-12-01 04:04:02,454 | INFO    | RR(q=3): avg WT=33.75 avg TAT=41.50
+2026-12-01 04:04:02,454 | INFO    | Saved table scheduling_random.csv
+2026-12-01 04:04:02,589 | INFO    | Saved chart scheduling_random.png
+2026-12-01 04:04:02,675 | INFO    | Saved chart gantt_random_sjf.png
+2026-12-01 04:04:02,675 | INFO    | Loaded 4 processes from processes_small.csv
+2026-12-01 04:04:02,675 | INFO    | FCFS: avg WT=5.75 avg TAT=11.25
+2026-12-01 04:04:02,675 | INFO    | SJF: avg WT=5.25 avg TAT=10.75
+2026-12-01 04:04:02,675 | INFO    | Priority: avg WT=5.25 avg TAT=10.75
+2026-12-01 04:04:02,675 | INFO    | RR(q=3): avg WT=8.50 avg TAT=14.00
+2026-12-01 04:04:02,676 | INFO    | Saved table scheduling_small.csv
+2026-12-01 04:04:02,841 | INFO    | Saved chart scheduling_small.png
+2026-12-01 04:04:02,922 | INFO    | Saved chart gantt_small_sjf.png
+2026-12-01 04:04:02,922 | INFO    | Loaded reference string (12 refs) from pages_belady.txt
+2026-12-01 04:04:02,923 | INFO    | FIFO frames=3: 9 faults / 12 refs
+2026-12-01 04:04:02,923 | INFO    | LRU frames=3: 10 faults / 12 refs
+2026-12-01 04:04:02,923 | INFO    | Optimal frames=3: 7 faults / 12 refs
+2026-12-01 04:04:02,923 | INFO    | Saved table memory_belady_f3.csv
+2026-12-01 04:04:02,994 | INFO    | Saved chart memory_belady_f3.png
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=1: 12 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=1: 12 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=1: 12 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=2: 12 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=2: 12 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=2: 9 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=3: 9 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=3: 10 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=3: 7 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=4: 10 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=4: 8 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=4: 6 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=5: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=5: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=5: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=6: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=6: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=6: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | FIFO frames=7: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | LRU frames=7: 5 faults / 12 refs
+2026-12-01 04:04:02,995 | INFO    | Optimal frames=7: 5 faults / 12 refs
+2026-12-01 04:04:03,078 | INFO    | Saved chart memory_belady_sweep.png
+2026-12-01 04:04:03,078 | INFO    | Loaded reference string (30 refs) from pages_random.txt
+2026-12-01 04:04:03,078 | INFO    | FIFO frames=3: 18 faults / 30 refs
+2026-12-01 04:04:03,078 | INFO    | LRU frames=3: 16 faults / 30 refs
+2026-12-01 04:04:03,078 | INFO    | Optimal frames=3: 13 faults / 30 refs
+2026-12-01 04:04:03,079 | INFO    | Saved table memory_random_f3.csv
+2026-12-01 04:04:03,173 | INFO    | Saved chart memory_random_f3.png
+2026-12-01 04:04:03,173 | INFO    | FIFO frames=1: 22 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | LRU frames=1: 22 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | Optimal frames=1: 22 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | FIFO frames=2: 21 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | LRU frames=2: 21 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | Optimal frames=2: 17 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | FIFO frames=3: 18 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | LRU frames=3: 16 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | Optimal frames=3: 13 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | FIFO frames=4: 14 faults / 30 refs
+2026-12-01 04:04:03,173 | INFO    | LRU frames=4: 14 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | Optimal frames=4: 9 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | FIFO frames=5: 10 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | LRU frames=5: 10 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | Optimal frames=5: 8 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | FIFO frames=6: 9 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | LRU frames=6: 8 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | Optimal frames=6: 7 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | FIFO frames=7: 7 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | LRU frames=7: 7 faults / 30 refs
+2026-12-01 04:04:03,174 | INFO    | Optimal frames=7: 7 faults / 30 refs
+2026-12-01 04:04:03,283 | INFO    | Saved chart memory_random_sweep.png
+2026-12-01 04:04:03,283 | INFO    | Loaded reference string (20 refs) from pages_textbook.txt
+2026-12-01 04:04:03,283 | INFO    | FIFO frames=3: 15 faults / 20 refs
+2026-12-01 04:04:03,283 | INFO    | LRU frames=3: 12 faults / 20 refs
+2026-12-01 04:04:03,283 | INFO    | Optimal frames=3: 9 faults / 20 refs
+2026-12-01 04:04:03,283 | INFO    | Saved table memory_textbook_f3.csv
+2026-12-01 04:04:03,396 | INFO    | Saved chart memory_textbook_f3.png
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=1: 20 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=1: 20 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=1: 20 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=2: 15 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=2: 17 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=2: 13 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=3: 15 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=3: 12 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=3: 9 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=4: 10 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=4: 8 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=4: 8 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=5: 9 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=5: 7 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=5: 7 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=6: 6 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=6: 6 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=6: 6 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | FIFO frames=7: 6 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | LRU frames=7: 6 faults / 20 refs
+2026-12-01 04:04:03,396 | INFO    | Optimal frames=7: 6 faults / 20 refs
+2026-12-01 04:04:03,510 | INFO    | Saved chart memory_textbook_sweep.png
+2026-12-01 04:04:03,510 | INFO    | Loaded Banker's data (5 processes, 3 resources) from banker_safe.json
+2026-12-01 04:04:03,511 | INFO    | Safety check: SAFE sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-12-01 04:04:03,511 | INFO    | Loaded Banker's data (4 processes, 3 resources) from banker_unsafe.json
+2026-12-01 04:04:03,511 | INFO    | Safety check: UNSAFE sequence=[]
+2026-12-01 04:04:03,511 | INFO    | Loaded disk data (8 requests) from disk_classic.json
+2026-12-01 04:04:03,511 | INFO    | FCFS: total head movement = 640
+2026-12-01 04:04:03,511 | INFO    | SSTF: total head movement = 236
+2026-12-01 04:04:03,511 | INFO    | SCAN: total head movement = 331
+2026-12-01 04:04:03,511 | INFO    | C-SCAN: total head movement = 382
+2026-12-01 04:04:03,512 | INFO    | Saved table disk_classic.csv
+2026-12-01 04:04:03,626 | INFO    | Saved chart disk_classic.png
+2026-12-01 04:04:03,753 | INFO    | Saved chart disk_classic_paths.png
+2026-12-01 04:04:03,753 | INFO    | Loaded disk data (12 requests) from disk_heavy.json
+2026-12-01 04:04:03,753 | INFO    | FCFS: total head movement = 1482
+2026-12-01 04:04:03,753 | INFO    | SSTF: total head movement = 344
+2026-12-01 04:04:03,753 | INFO    | SCAN: total head movement = 350
+2026-12-01 04:04:03,753 | INFO    | C-SCAN: total head movement = 509
+2026-12-01 04:04:03,753 | INFO    | Saved table disk_heavy.csv
+2026-12-01 04:04:03,862 | INFO    | Saved chart disk_heavy.png
+2026-12-01 04:04:03,998 | INFO    | Saved chart disk_heavy_paths.png
+2026-12-01 04:04:03,999 | INFO    | Full comparison finished with 0 skipped file(s)

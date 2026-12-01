@@ -1,0 +1,4 @@
+Algorithm,Frames,Refs,Faults,Hits,Hit ratio
+FIFO,3,12,9,3,25.00%
+LRU,3,12,10,2,16.67%
+Optimal,3,12,7,5,41.67%

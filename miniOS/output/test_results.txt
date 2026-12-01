@@ -1,0 +1,40 @@
+test_invalid_process_id (tests.test_all.TestDeadlock.test_invalid_process_id) ... ok
+test_request_exceeds_claim (tests.test_all.TestDeadlock.test_request_exceeds_claim) ... P1 request [9, 9, 9]: Denied: request exceeds the process's maximum claim
+ok
+test_request_granted (tests.test_all.TestDeadlock.test_request_granted) ... ok
+test_request_must_wait (tests.test_all.TestDeadlock.test_request_must_wait) ... ok
+test_request_unsafe_denied (tests.test_all.TestDeadlock.test_request_unsafe_denied) ... ok
+test_safe_state (tests.test_all.TestDeadlock.test_safe_state) ... ok
+test_unsafe_state (tests.test_all.TestDeadlock.test_unsafe_state) ... ok
+test_bad_header (tests.test_all.TestLoaders.test_bad_header) ... ok
+test_bad_pages (tests.test_all.TestLoaders.test_bad_pages) ... ok
+test_banker_alloc_exceeds_max (tests.test_all.TestLoaders.test_banker_alloc_exceeds_max) ... ok
+test_banker_bad_json (tests.test_all.TestLoaders.test_banker_bad_json) ... ok
+test_disk_request_outside_disk (tests.test_all.TestLoaders.test_disk_request_outside_disk) ... ok
+test_duplicate_pid (tests.test_all.TestLoaders.test_duplicate_pid) ... ok
+test_missing_file (tests.test_all.TestLoaders.test_missing_file) ... ok
+test_negative_burst (tests.test_all.TestLoaders.test_negative_burst) ... ok
+test_non_numeric (tests.test_all.TestLoaders.test_non_numeric) ... ok
+test_valid_csv (tests.test_all.TestLoaders.test_valid_csv) ... ok
+test_beladys_anomaly (tests.test_all.TestMemory.test_beladys_anomaly) ... ok
+test_boundary_one_frame (tests.test_all.TestMemory.test_boundary_one_frame) ... ok
+test_invalid_empty_refs (tests.test_all.TestMemory.test_invalid_empty_refs) ... ok
+test_invalid_zero_frames (tests.test_all.TestMemory.test_invalid_zero_frames) ... ok
+test_optimal_is_lower_bound (tests.test_all.TestMemory.test_optimal_is_lower_bound) ... ok
+test_textbook_values (tests.test_all.TestMemory.test_textbook_values) ... ok
+test_boundary_idle_gap (tests.test_all.TestScheduler.test_boundary_idle_gap) ... ok
+test_boundary_single_process (tests.test_all.TestScheduler.test_boundary_single_process) ... ok
+test_fcfs_valid (tests.test_all.TestScheduler.test_fcfs_valid) ... ok
+test_invalid_empty (tests.test_all.TestScheduler.test_invalid_empty) ... ok
+test_invalid_quantum (tests.test_all.TestScheduler.test_invalid_quantum) ... ok
+test_priority_order (tests.test_all.TestScheduler.test_priority_order) ... ok
+test_round_robin_finishes_everyone (tests.test_all.TestScheduler.test_round_robin_finishes_everyone) ... ok
+test_sjf_beats_fcfs_on_waiting (tests.test_all.TestScheduler.test_sjf_beats_fcfs_on_waiting) ... ok
+test_boundary_single_request (tests.test_all.TestStorage.test_boundary_single_request) ... ok
+test_classic_totals (tests.test_all.TestStorage.test_classic_totals) ... ok
+test_invalid_empty (tests.test_all.TestStorage.test_invalid_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.003s
+
+OK

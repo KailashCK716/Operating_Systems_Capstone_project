@@ -1,0 +1,16 @@
+[HANDLED ] missing file
+            -> File not found: data/nope.csv
+[HANDLED ] negative burst
+            -> Line 2: burst must be > 0
+[HANDLED ] non-numeric arrival
+            -> 'arrival' must be an integer, got 'zero'
+[HANDLED ] duplicate pid
+            -> Line 3: duplicate pid A
+[HANDLED ] round robin quantum 0
+            -> Time quantum must be a positive integer
+[HANDLED ] 0 memory frames
+            -> Number of frames must be a positive integer
+[HANDLED ] bad reference string
+            -> 'page' must be an integer, got 'x'
+[HANDLED ] malformed JSON
+            -> Invalid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)

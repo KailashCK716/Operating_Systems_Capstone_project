@@ -1,0 +1,5 @@
+Algorithm,Avg WT,Avg TAT,Throughput,CPU util %
+FCFS,20.60,27.80,0.139,100.0
+SJF,20.20,27.40,0.139,100.0
+Priority,20.40,27.60,0.139,100.0
+RR(q=3),7.40,14.60,0.139,100.0

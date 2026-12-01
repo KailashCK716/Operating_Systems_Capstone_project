@@ -1,0 +1,5 @@
+Algorithm,Total head movement,Avg seek / request
+FCFS,1482,123.50
+SSTF,344,28.67
+SCAN,350,29.17
+C-SCAN,509,42.42
