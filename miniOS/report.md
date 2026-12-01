@@ -1,6 +1,6 @@
 # MiniOS Simulator: Capstone Report
 
-**Name:** Garvit  |  **Course:** Operating Systems  |  **Tools:** Python 3, Bash, matplotlib (Ubuntu on WSL)
+**Name:** Kailash Yadav |  **Course:** Operating Systems  |  **Tools:** Python 3, Bash, matplotlib (Ubuntu on WSL)
 
 ## 1. Problem statement
 Operating systems must share scarce resources (CPU, memory, devices) among competing processes.
